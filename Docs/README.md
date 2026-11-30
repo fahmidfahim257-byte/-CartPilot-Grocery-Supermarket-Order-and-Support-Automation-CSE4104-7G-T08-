@@ -24,3 +24,9 @@ All project documents are organized by development phase in the `docs/` director
 * [Activity Diagram](Week%2004/CSE4104-7G-T08_ActivityDiagram.pdf)
 * [AI Integration Workflow](Week%2004/CSE4104-7G-T08_AIWorkflowDiagram.pdf)
 
+## Week 05 Assignment — UI/UX Design and Development Planning
+
+* [System Architecture Diagram](Week%2004/CSE4104-7G-T08_SystemDesign.pdf)
+* [Activity Diagram](Week%2004/CSE4104-7G-T08_ActivityDiagram.pdf)
+* [AI Integration Workflow](Week%2004/CSE4104-7G-T08_AIWorkflowDiagram.pdf)
+
